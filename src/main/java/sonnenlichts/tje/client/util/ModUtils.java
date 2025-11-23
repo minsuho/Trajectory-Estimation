@@ -400,7 +400,6 @@ public class ModUtils {
         }
     }
 
-
     public static ItemStack getCorrectItem(Player player) {
         InteractionHand hand = player.getUsedItemHand();
         ItemStack mainStack = player.getItemInHand(InteractionHand.MAIN_HAND);
